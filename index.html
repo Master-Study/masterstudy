@@ -1,0 +1,724 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Master-Study | Study Engineering Project</title>
+  <meta name="description" content="Master-Studyは、AI・デジタル技術を用いて勉強に役立つ環境を構築する教育デジタルプロジェクトです。">
+
+  <style>
+    :root {
+      --bg: #08090c;
+      --surface: #111319;
+      --surface2: #181b23;
+      --text: #f5f7fa;
+      --muted: #9298a5;
+      --accent: #5b8cff;
+      --border: #252933;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans JP", "Segoe UI", sans-serif;
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(8, 9, 12, 0.92);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 120px 0 110px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 550px;
+      height: 550px;
+      background: radial-gradient(
+        circle,
+        rgba(56, 100, 220, 0.15),
+        transparent 70%
+      );
+      top: -180px;
+      right: -150px;
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 86px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+      font-weight: 900;
+      margin-bottom: 30px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero-description {
+      max-width: 650px;
+      color: #b7bdc9;
+      font-size: 15px;
+      margin-bottom: 38px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .button-primary {
+      background: var(--accent);
+      color: white;
+    }
+
+    .button-primary:hover {
+      background: #7ba2ff;
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .button-outline:hover {
+      background: var(--surface2);
+    }
+
+    /* SECTION */
+
+    section {
+      padding: 85px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-heading {
+      margin-bottom: 42px;
+    }
+
+    .section-label {
+      color: var(--accent);
+      font-size: 11px;
+      letter-spacing: 3px;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      font-size: 32px;
+      margin-top: 8px;
+      font-weight: 800;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 12px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+      position: relative;
+      transition: 0.25s;
+      min-height: 240px;
+    }
+
+    .project-card:hover {
+      border-color: #454e62;
+      transform: translateY(-4px);
+    }
+
+    .project-card.active {
+      border-color: rgba(91, 140, 255, 0.55);
+      background: linear-gradient(
+        145deg,
+        #141a29,
+        #111319 70%
+      );
+    }
+
+    .project-number {
+      color: #555d6c;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .project-status {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: #9bb8ff;
+      border: 1px solid rgba(91, 140, 255, 0.4);
+      padding: 3px 9px;
+      border-radius: 3px;
+    }
+
+    .project-card h3 {
+      font-size: 25px;
+      margin-top: 14px;
+      letter-spacing: 1px;
+    }
+
+    .project-card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .project-link:hover {
+      color: #a4beff;
+    }
+
+    .coming-soon {
+      color: #656c79;
+      font-size: 12px;
+      margin-top: 20px;
+    }
+
+    /* CONCEPT */
+
+    .concept-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 45px;
+    }
+
+    .concept-box h3 {
+      font-size: 27px;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .concept-box h3 span {
+      color: var(--accent);
+    }
+
+    .concept-box p {
+      color: #aab1bf;
+      font-size: 14px;
+      max-width: 750px;
+    }
+
+    .concept-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .concept-tags span {
+      border: 1px solid var(--border);
+      padding: 5px 13px;
+      border-radius: 4px;
+      color: #aeb8cb;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    /* DEVELOPER */
+
+    .developer-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .developer-title {
+      font-size: 34px;
+      line-height: 1.5;
+      font-weight: 800;
+    }
+
+    .developer-title span {
+      color: var(--accent);
+    }
+
+    .developer-text {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .developer-text p + p {
+      margin-top: 15px;
+    }
+
+    /* BLOG */
+
+    .blog-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 30px;
+      transition: 0.2s;
+    }
+
+    .blog-card:hover {
+      border-color: #454e62;
+      background: var(--surface2);
+    }
+
+    .blog-card small {
+      color: var(--accent);
+      letter-spacing: 2px;
+      font-size: 10px;
+    }
+
+    .blog-card h3 {
+      font-size: 19px;
+      margin-top: 5px;
+    }
+
+    .blog-card p {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .blog-arrow {
+      color: var(--accent);
+      font-size: 24px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 35px 0;
+      color: #656c79;
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-logo {
+      color: #aeb5c3;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 700px) {
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav {
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding: 85px 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .concept-box {
+        padding: 28px;
+      }
+
+      .developer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .blog-card {
+        padding: 22px;
+      }
+
+      .section-heading h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">MASTER<span>-</span>STUDY</a>
+
+      <nav>
+        <a href="#projects">PROJECTS</a>
+        <a href="#concept">CONCEPT</a>
+        <a href="#developer">DEVELOPER</a>
+        <a href="#blog">BLOG</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <div class="hero">
+      <div class="container">
+        <div class="eyebrow">STUDY ENGINEERING PROJECT</div>
+
+        <h1>
+          MASTER<span>-</span><br>
+          STUDY.
+        </h1>
+
+        <p class="hero-description">
+          勉強の可能性を、デジタルで拡張する。<br>
+          Master-Studyは、AI・デジタル技術を用いて
+          勉強に役立つ環境を構築する教育デジタルプロジェクトです。<br>
+          学びを支える、新しい仕組みを創造します。
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="button button-primary">
+            PROJECTS →
+          </a>
+
+          <a href="#concept" class="button button-outline">
+            OUR CONCEPT
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">01 / PROJECTS</div>
+          <h2>プロジェクト</h2>
+          <p>
+            Master-Studyを構成する、学習支援サービス群。
+            それぞれが独立した一つのピースとして機能します。
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- MoshiMaster -->
+          <article class="project-card active">
+            <div class="project-number">PROJECT 001</div>
+
+            <div class="project-status">
+              ● RELEASED
+            </div>
+
+            <h3>MoshiMaster</h3>
+
+            <p>
+              模試を通じて学力を診断し、
+              高校受験に向けた学習を支援するサービス。
+            </p>
+
+            <a
+              href="https://master-study.github.io/moshimaster/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              ACCESS PROJECT →
+            </a>
+          </article>
+
+          <!-- StudyLab -->
+          <article class="project-card">
+            <div class="project-number">PROJECT 002</div>
+
+            <div class="project-status">
+              IN DEVELOPMENT
+            </div>
+
+            <h3>StudyLab</h3>
+
+            <p>
+              日々の学習を記録・分析し、
+              自分の成長を見つける勉強トレーナー。
+            </p>
+
+            <div class="coming-soon">
+              COMING SOON
+            </div>
+          </article>
+
+          <!-- MemoryX -->
+          <article class="project-card">
+            <div class="project-number">PROJECT 003</div>
+
+            <div class="project-status">
+              PLANNED
+            </div>
+
+            <h3>MemoryX</h3>
+
+            <p>
+              記憶・定着をサポートする、
+              新しい学習システムの構想。
+            </p>
+
+            <div class="coming-soon">
+              FUTURE PROJECT
+            </div>
+          </article>
+
+          <!-- Future -->
+          <article class="project-card">
+            <div class="project-number">PROJECT 004 — ∞</div>
+
+            <h3>Future Projects</h3>
+
+            <p>
+              学びに役立つ可能性を探求し、
+              新たなサービスを開発していきます。
+            </p>
+
+            <div class="coming-soon">
+              MORE PROJECTS TO COME
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONCEPT -->
+    <section id="concept">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">02 / CONCEPT</div>
+          <h2>Master-Studyとは</h2>
+        </div>
+
+        <div class="concept-box">
+          <h3>
+            学習環境を、<span>デジタルで構築する。</span>
+          </h3>
+
+          <p>
+            Master-Studyは、AI・デジタル技術を用いた
+            勉強サイト制作群です。
+            模試、学習管理、記憶定着など、
+            勉強に関わるさまざまな課題に対して、
+            デジタルの力で新たな解決方法を考えます。
+          </p>
+
+          <p style="margin-top: 15px;">
+            一つのサービスだけで完結するのではなく、
+            複数のプロジェクトを組み合わせることで、
+            より充実した学習環境の構築を目指します。
+          </p>
+
+          <div class="concept-tags">
+            <span>EDTECH</span>
+            <span>AI TECHNOLOGY</span>
+            <span>DIGITAL LEARNING</span>
+            <span>STUDY ENGINEERING</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DEVELOPER -->
+    <section id="developer">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">03 / DEVELOPER</div>
+          <h2>開発者について</h2>
+        </div>
+
+        <div class="developer-content">
+
+          <div>
+            <div class="developer-title">
+              目指すのは、<br>
+              <span>スタディーエンジニア。</span>
+            </div>
+          </div>
+
+          <div class="developer-text">
+            <p>
+              勉強するだけでなく、勉強を支える仕組みそのものを
+              設計・開発する。
+            </p>
+
+            <p>
+              Master-Studyの開発者は、
+              AIやデジタル技術を活用し、
+              学習に役立つサービスを生み出す
+              「スタディーエンジニア」を目指しています。
+            </p>
+
+            <p>
+              アイデアを形にし、一つずつプロジェクトを積み重ねながら、
+              新しい学習環境の可能性を探求していきます。
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">04 / DEVELOPER BLOG</div>
+          <h2>開発者ブログ</h2>
+          <p>
+            Master-Studyの開発記録、プロジェクトの進捗、
+            アイデアなどを発信します。
+          </p>
+        </div>
+
+        <a href="blog.html" class="blog-card">
+          <div>
+            <small>MASTER-STUDY DEVELOPMENT BLOG</small>
+            <h3>開発者ブログを見る</h3>
+            <p>
+              プロジェクトの裏側や開発の記録をチェック。
+            </p>
+          </div>
+
+          <div class="blog-arrow">→</div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo">MASTER-STUDY</div>
+        <p>Study Engineering Project</p>
+      </div>
+
+      <div>
+        © 2026 Master-Study
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
