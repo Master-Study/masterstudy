@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MoshiMaster開発計画 2027 #1 | Master-Study</title>
+  <meta name="description" content="MoshiMasterの2027年開発計画、模試スケジュール、受験メディアの投稿予定、新キャラクター「シータくん」を発表します。">
+
+  <style>
+    :root {
+      --bg: #08090c;
+      --surface: #111319;
+      --text: #f5f7fa;
+      --muted: #9298a5;
+      --accent: #5b8cff;
+      --border: #252933;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans JP", "Segoe UI", sans-serif;
+      line-height: 1.9;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(850px, 90%);
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .article-header {
+      padding: 75px 0 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .label {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.5;
+      margin: 18px 0;
+      font-weight: 800;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    main {
+      padding: 50px 0 80px;
+    }
+
+    .article-content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px;
+    }
+
+    .article-content p {
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+
+    .article-content h2 {
+      font-size: 22px;
+      margin: 35px 0 20px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .article-content strong {
+      color: #a9c2ff;
+    }
+
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 14px;
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid var(--border);
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    .article-content th {
+      background: #191d27;
+      color: #a9c2ff;
+    }
+
+    .character-image {
+      display: block;
+      width: min(100%, 400px);
+      margin: 30px auto;
+      border-radius: 10px;
+    }
+
+    .article-footer {
+      margin-top: 40px;
+      padding-top: 25px;
+      border-top: 1px solid var(--border);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-right: 20px;
+    }
+
+    .back-link:hover {
+      color: #a4beff;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: #656c79;
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo {
+      color: #aeb5c3;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+      }
+
+      .article-header {
+        padding: 55px 0 30px;
+      }
+
+      .article-content {
+        padding: 25px;
+      }
+
+      .article-content p {
+        font-size: 14px;
+      }
+
+      .article-content table {
+        font-size: 12px;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 9px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        MASTER<span>-</span>STUDY
+      </a>
+
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="blog.html">BLOG</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="article-header">
+    <div class="container">
+
+      <div class="label">
+        MASTER-STUDY / DEVELOPMENT BLOG
+      </div>
+
+      <h1>MoshiMaster開発計画 2027 #1</h1>
+
+      <div class="date">
+        最終編集日：2026/12/13
+      </div>
+
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <article class="article-content">
+
+        <p>
+          こんにちは。Master-Study 管理者です。
+        </p>
+
+        <p>
+          MoshiMasterでは、2027年度に向けて、
+          学習サービスの開発を進めていきます。
+        </p>
+
+        <p>
+          多忙により制作が今のところは停滞しておりますが、
+          2027年3月頃から本格的な開発を進めるとともに、
+          充実した受験メディアを構築します。
+        </p>
+
+        <p>
+          今回は、2027年の開発計画や、
+          今後の受験メディアについてお伝えします。
+        </p>
+
+        <h2>1. MoshiMasterの今後の方向性</h2>
+
+        <p>
+          MoshiMasterは、最終的には高校受験に限らず、
+          幅広い受験生を支えるサービスを目指しています。
+        </p>
+
+        <p>
+          しかし、最初からすべての学習分野に
+          対応することは容易ではありません。
+        </p>
+
+        <p>
+          そのため、まずは高校受験を中心に展開し、
+          少しずつサービスの幅を広げていく方針です。
+        </p>
+
+        <p>
+          第一段階として、高校受験を目指す中学生向けの
+          模試や受験メディアの開発・運営に取り組んでいきます。
+        </p>
+
+        <h2>2. MoshiMaster 2027年スケジュール</h2>
+
+        <p>
+          2027年の開発スケジュールは、以下の通りです。
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>時期</th>
+              <th>内容</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>3月〜4月</td>
+              <td>構築期・模試システムの初期整備</td>
+            </tr>
+
+            <tr>
+              <td>5月〜7月</td>
+              <td>模試システム・問題完成</td>
+            </tr>
+
+            <tr>
+              <td>9月（予定）</td>
+              <td>2027年度第1回 高校受験・全国公立マスター模試</td>
+            </tr>
+
+            <tr>
+              <td>12月（予定）</td>
+              <td>2027年度第2回 高校受験・全国公立マスター模試</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          まずは模試システムの構築と問題の完成を優先し、
+          その後、模試の実施を目指します。
+        </p>
+
+        <p>
+          なお、上記のスケジュールは現時点での予定であり、
+          今後変更となる可能性があります。
+        </p>
+
+        <h2>3. 受験メディアについて</h2>
+
+        <p>
+          MoshiMasterでは、模試の開発だけでなく、
+          受験に関する情報を発信するメディアの構築も
+          進めていきます。
+        </p>
+
+        <p>
+          2027年の
+          受験メディア投稿本数は、
+          <strong>20本程度</strong>を予定しております。
+        </p>
+
+        <p>
+          受験に関する情報や学習に役立つ内容など、
+          読者の皆様にとって充実したメディアとなるよう、
+          投稿を進めていきます。
+        </p>
+
+        <h2>4. 新キャラクター「シータくん」の発表</h2>
+
+        <p>
+          このたび、MoshiMasterの新キャラクター
+          <strong>「シータくん」</strong>
+          を発表します。
+        </p>
+
+        <!-- シータくんの画像を配置してください -->
+        <!-- 例：画像ファイル名を theta.png にする場合 -->
+
+        <img
+          src="theta.png"
+          alt="MoshiMaster公式キャラクター シータくん"
+          class="character-image"
+        >
+
+        <p>
+          シータくんは、今後のMoshiMasterに登場するキャラクターです。
+        </p>
+
+        <p>
+          受験メディアやサービスを通じて、
+          皆様に親しんでいただける存在となることを目指しています。
+        </p>
+
+        <p>
+          今後の活躍にもぜひご注目ください。
+        </p>
+
+        <h2>おわりに</h2>
+
+        <p>
+          MoshiMasterは、現在開発の途中にあるサービスです。
+        </p>
+
+        <p>
+          まずは高校受験を中心に展開し、
+          将来的にはより幅広い学習者に学びの選択肢を届けられるよう、
+          少しずつ開発・改善を進めていきます。
+        </p>
+
+        <p>
+          今後の開発状況や受験メディアの投稿については、
+          随時お知らせしていく予定です。
+        </p>
+
+        <p>
+          <strong>
+            今後ともMoshiMasterをよろしくお願いいたします。
+          </strong>
+        </p>
+
+        <div class="article-footer">
+          <a href="blog.html" class="back-link">
+            ← 記事一覧へ戻る
+          </a>
+
+          <a href="index.html" class="back-link">
+            MASTER-STUDY TOP →
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo">MASTER-STUDY</div>
+        <p>Study Engineering Project</p>
+      </div>
+
+      <div>
+        © 2026 Master-Study
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
