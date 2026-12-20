@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>M-1グランプリから見る「継続」の面白さ | Master-Study</title>
+  <meta name="description" content="M-1グランプリの連続決勝進出を例に、適度に困難な目標を継続することの面白さと、勉強におけるモチベーションについて考えます。">
+
+  <style>
+    :root {
+      --bg: #08090c;
+      --surface: #111319;
+      --text: #f5f7fa;
+      --muted: #9298a5;
+      --accent: #5b8cff;
+      --border: #252933;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans JP", "Segoe UI", sans-serif;
+      line-height: 1.9;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(850px, 90%);
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .article-header {
+      padding: 75px 0 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .label {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.5;
+      margin: 18px 0;
+      font-weight: 800;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    main {
+      padding: 50px 0 80px;
+    }
+
+    .article-content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px;
+    }
+
+    .article-content p {
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+
+    .article-content h2 {
+      font-size: 22px;
+      margin: 35px 0 20px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .article-content strong {
+      color: #a9c2ff;
+    }
+
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 14px;
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid var(--border);
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    .article-content th {
+      background: #191d27;
+      color: #a9c2ff;
+    }
+
+    .character-image {
+      display: block;
+      width: min(100%, 400px);
+      margin: 30px auto;
+      border-radius: 10px;
+    }
+
+    .article-footer {
+      margin-top: 40px;
+      padding-top: 25px;
+      border-top: 1px solid var(--border);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-right: 20px;
+    }
+
+    .back-link:hover {
+      color: #a4beff;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: #656c79;
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo {
+      color: #aeb5c3;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+      }
+
+      .article-header {
+        padding: 55px 0 30px;
+      }
+
+      .article-content {
+        padding: 25px;
+      }
+
+      .article-content p {
+        font-size: 14px;
+      }
+
+      .article-content table {
+        font-size: 12px;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 9px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        MASTER<span>-</span>STUDY
+      </a>
+
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="blog.html">BLOG</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="article-header">
+    <div class="container">
+
+      <div class="label">
+        MASTER-STUDY / DEVELOPMENT BLOG
+      </div>
+
+      <h1>M-1グランプリから見る「継続」の面白さ</h1>
+
+      <div class="date">
+        最終編集日：2026/12/20
+      </div>
+
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <article class="article-content">
+
+  <!-- M-1記事のアイキャッチ画像 -->
+  <img
+    src="m1-lowpoly.png"
+    alt="ローポリゴンで表現した漫才コンビのイメージ"
+    class="character-image"
+  >
+
+        <p>
+          こんにちは。Master-Study 開発者です。
+        </p>
+
+        <p>
+          今年もM-1グランプリの季節がやってきました。
+          毎年、多くのお笑いコンビが漫才日本一を目指して挑戦するこの大会。
+          決勝に進出するだけでも非常に難しいことですが、
+          中には何年にもわたって決勝進出を続けるコンビもいます。
+        </p>
+
+        <p>
+          今回は、M-1グランプリをきっかけに、
+          「継続することの面白さ」について考えてみたいと思います。
+        </p>
+
+        <h2>1. M-1グランプリに見る「継続」</h2>
+
+        <p>
+          M-1グランプリでは、毎年多くのコンビが予選に参加します。
+          その中で決勝に進出することは、決して簡単なことではありません。
+        </p>
+
+        <p>
+          例えば、真空ジェシカは6年連続で決勝に進出するなど、
+          長年にわたって高い水準で挑戦を続けています。
+        </p>
+
+        <p>
+          毎年同じ大会に挑み、漫才を磨き続ける。
+          その継続には、相当な努力が必要だと考えられます。
+        </p>
+
+        <p>
+          ここで注目したいのは、単に「継続することが大切」という点ではありません。
+          <strong>継続すること自体が、モチベーションになる可能性がある</strong>
+          という点です。
+        </p>
+
+        <h2>2. 「やや困難な継続」がモチベーションになる？</h2>
+
+        <p>
+          もし、何の努力もせずに毎年決勝へ進出できるとしたら、
+          その目標はあまり大きな挑戦ではないかもしれません。
+        </p>
+
+        <p>
+          一方で、あまりにも難しく、努力しても達成できる見込みが
+          ほとんどない目標では、継続する意欲を持つことも難しくなります。
+        </p>
+
+        <p>
+          その中間にある、
+          「簡単ではないけれど、努力すれば達成できるかもしれない」
+          という目標。
+        </p>
+
+        <p>
+          私は、このような目標を継続することが、
+          一種のモチベーションになるのではないかと考えています。
+        </p>
+
+        <p>
+          今年も決勝に進出できるかもしれない。
+          しかし、必ず進出できるわけではない。
+        </p>
+
+        <p>
+          このような適度な困難さが、挑戦を続ける理由の一つに
+          なっている可能性があります。
+        </p>
+
+        <h2>3. 「適度な困難さ」は人によって異なる</h2>
+
+        <p>
+          ただし、ここで重要なのは、
+          <strong>目標が適度に困難であるかどうかは、
+          その人自身によって異なる</strong>ということです。
+        </p>
+
+        <p>
+          例えば、一般の人がいきなりM-1グランプリで
+          6年連続決勝進出を目指すことは、
+          非常に困難な目標だと考えられます。
+        </p>
+
+        <p>
+          しかし、すでに何度も決勝に進出しているコンビにとっては、
+          これまでの経験や実績を踏まえた、
+          一つの挑戦として捉えられるかもしれません。
+        </p>
+
+        <p>
+          もちろん、決勝進出を続けること自体が
+          誰にとっても同じようなモチベーションになるとは限りません。
+        </p>
+
+        <p>
+          目標の難易度は、目標そのものだけで決まるのではなく、
+          挑戦する人の経験や能力、興味などにも左右されるのではないでしょうか。
+        </p>
+
+        <h2>4. 高校受験時の自分の経験</h2>
+
+        <p>
+          私自身も、高校受験に向けた塾での勉強において、
+          継続することが強いモチベーションになった経験があります。
+        </p>
+
+        <p>
+          それは、
+          <strong>「1番上のクラスを継続すること」</strong>
+          でした。
+        </p>
+
+        <p>
+          もちろん、最上位クラスに在籍することだけが
+          勉強の目的だったわけではありません。
+        </p>
+
+        <p>
+          しかし、そのクラスに居続けるためには、
+          一定の努力を続ける必要がありました。
+        </p>
+
+        <p>
+          次の機会にも最上位クラスを維持できるか。
+          その目標が、日々の勉強における
+          強いモチベーションの一つになっていました。
+        </p>
+
+        <p>
+          この経験からも、自分にとって適度に困難な目標を持ち、
+          それを継続することには、
+          勉強を続ける理由を生み出す面白さがあると感じています。
+        </p>
+
+        <h2>5. 勉強における「継続」の面白さ</h2>
+
+        <p>
+          勉強においても、継続することがモチベーションになる
+          場面はあるのではないでしょうか。
+        </p>
+
+        <p>
+          例えば、毎日少しずつ学習を進めることや、
+          目標とする成績を維持すること、
+          あるいは自分で決めた学習習慣を続けること。
+        </p>
+
+        <p>
+          こうした目標は、人によって難易度が異なります。
+        </p>
+
+        <p>
+          すぐに達成できる目標では物足りない。
+          しかし、難しすぎる目標では続けることが難しい。
+        </p>
+
+        <p>
+          だからこそ、自分にとって適度に困難な目標を設定することが、
+          学習のモチベーションにつながる可能性があります。
+        </p>
+
+        <p>
+          そして、目標を達成した後に、
+          さらに次の目標を設定する。
+        </p>
+
+        <p>
+          このような繰り返しが、
+          勉強を継続するための一つの仕組みになるのかもしれません。
+        </p>
+
+        <h2>おわりに</h2>
+
+        <p>
+          M-1グランプリの連続決勝進出を例に、
+          継続することの面白さについて考えてみました。
+        </p>
+
+        <p>
+          継続は、必ずしも簡単なことではありません。
+          しかし、自分にとって適度に困難な目標を持つことで、
+          継続そのものがモチベーションになる可能性があります。
+        </p>
+
+        <p>
+          もちろん、目標の設定方法やモチベーションの感じ方は人それぞれです。
+          無理に同じ目標を持つ必要はありません。
+        </p>
+
+        <p>
+          自分に合った目標を見つけ、
+          少しずつ挑戦を続けていく。
+        </p>
+
+        <p>
+          その過程にも、面白さがあるのではないでしょうか。
+        </p>
+
+        <p>
+          <strong>
+            今後もMaster-Studyでは、
+            勉強に関するさまざまな考え方を発信していきます。
+          </strong>
+        </p>
+
+        <div class="article-footer">
+          <a href="blog.html" class="back-link">
+            ← 記事一覧へ戻る
+          </a>
+
+          <a href="index.html" class="back-link">
+            MASTER-STUDY TOP →
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo">MASTER-STUDY</div>
+        <p>Study Engineering Project</p>
+      </div>
+
+      <div>
+        © 2026 Master-Study
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
