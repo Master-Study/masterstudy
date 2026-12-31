@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Master-Study 運営理念 | Master-Study</title>
+  <meta name="description" content="Master-Studyが掲げる運営理念、サイト制作方針、利用者への責任、そして将来に向けた展望について紹介します。">
+
+  <style>
+    :root {
+      --bg: #08090c;
+      --surface: #111319;
+      --text: #f5f7fa;
+      --muted: #9298a5;
+      --accent: #5b8cff;
+      --border: #252933;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans JP", "Segoe UI", sans-serif;
+      line-height: 1.9;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(850px, 90%);
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .article-header {
+      padding: 75px 0 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .label {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.5;
+      margin: 18px 0;
+      font-weight: 800;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    main {
+      padding: 50px 0 80px;
+    }
+
+    .article-content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px;
+    }
+
+    .article-content p {
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+
+    .article-content h2 {
+      font-size: 22px;
+      margin: 35px 0 20px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .article-content h3 {
+      font-size: 17px;
+      margin: 25px 0 12px;
+      color: #a9c2ff;
+    }
+
+    .article-content strong {
+      color: #a9c2ff;
+    }
+
+    .article-content ul {
+      padding-left: 25px;
+      margin: 10px 0 25px;
+      font-size: 15px;
+    }
+
+    .article-content li {
+      margin-bottom: 8px;
+    }
+
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 14px;
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid var(--border);
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    .article-content th {
+      background: #191d27;
+      color: #a9c2ff;
+    }
+
+    .article-footer {
+      margin-top: 40px;
+      padding-top: 25px;
+      border-top: 1px solid var(--border);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-right: 20px;
+    }
+
+    .back-link:hover {
+      color: #a4beff;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: #656c79;
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo {
+      color: #aeb5c3;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+      }
+
+      .article-header {
+        padding: 55px 0 30px;
+      }
+
+      .article-content {
+        padding: 25px;
+      }
+
+      .article-content p,
+      .article-content ul {
+        font-size: 14px;
+      }
+
+      .article-content table {
+        font-size: 12px;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 9px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        MASTER<span>-</span>STUDY
+      </a>
+
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="blog.html">BLOG</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="article-header">
+    <div class="container">
+
+      <div class="label">
+        MASTER-STUDY / DEVELOPMENT BLOG
+      </div>
+
+      <h1>Master-Study 運営理念</h1>
+
+      <div class="date">
+        制定日：2026/12/31
+      </div>
+
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <article class="article-content">
+
+        <h2>1. 運営目的</h2>
+
+        <p>
+          Master-Studyは、<strong>誰もが平等に教育機会を得られるようにすること</strong>を基本理念とする。
+        </p>
+
+        <p>
+          経済的、社会的な事情によって「学習ができない」という状態をなくし、誰もが学びたいときに学べる環境の実現を目指す。
+        </p>
+
+        <p>
+          そのために、無料もしくは少額で利用できるサービスを通して、質の高い教育機会を提供する。
+        </p>
+
+        <p>
+          また、質の高い教育とは、幅広い学習者のニーズに対応できるものであると考える。
+          基礎的な内容の習得から高度な学力の向上まで、さまざまな学習段階や目的に対応できるサービスを目指す。
+        </p>
+
+        <h2>2. サイト制作方針</h2>
+
+        <h3>2 分類</h3>
+
+        <p>
+          Master-Studyが開発・公開するサイトは、大きく3つの種類に分類する。
+        </p>
+
+        <table>
+          <tr>
+            <th>分類</th>
+            <th>目的</th>
+          </tr>
+          <tr>
+            <td>環境型</td>
+            <td>より良い学習環境の構築を支援する。</td>
+          </tr>
+          <tr>
+            <td>特訓型</td>
+            <td>実践的な練習や特定分野の習得を支援する。</td>
+          </tr>
+          <tr>
+            <td>講座型</td>
+            <td>体系的で理解しやすい知識を提供する。</td>
+          </tr>
+        </table>
+
+        <h3>3 環境型サイト</h3>
+
+        <p>
+          デジタル自習室のように、学習者がより良い学習環境を構築し、学習に取り組めるよう支援することを目的とする。
+        </p>
+
+        <h3>4 特訓型サイト</h3>
+
+        <p>
+          模擬テストによる本番への実践的な練習や、特定の分野における知識・技能の習得および向上を支援することを目的とする。
+        </p>
+
+        <h3>5 講座型サイト</h3>
+
+        <p>
+          解説や講座を通じて、体系的で理解しやすい知識を提供することを目的とする。
+        </p>
+
+        <h2>3. サイト制作において望ましいこと</h2>
+
+        <h3>6 独自性</h3>
+
+        <p>
+          それぞれのサイトに、他の学習サイトや特定の塾・学校が運営するサイトとは異なる、独自の特徴や価値を持たせるものとする。
+        </p>
+
+        <h3>7 正確性</h3>
+
+        <p>
+          利用者が正確で分かりやすい知識を得て、理解を深められるよう努める。
+        </p>
+
+        <p>
+          特定の知識について講座型サイトで解説する場合は、その内容の根拠や信頼性を確認するものとする。
+        </p>
+
+        <h3>8 改善・フィードバック</h3>
+
+        <p>
+          サイト内の記述内容やシステムについて、定期的かつ迅速に点検を行い、不適切な点や改善すべき点がないか確認し、継続的な改善に努める。
+        </p>
+
+        <p>
+          また、開発が一通り落ち着いた段階で、問い合わせ窓口の設置などを行い、利用者の意見や要望を取り入れ、利用者の視点に立ったサービスの改善を目指す。
+        </p>
+
+        <h2>4. サイト制作においてやるべきでないこと</h2>
+
+        <h3>9 利益を第一の目的とすること</h3>
+
+        <p>
+          Master-Studyは、先述した運営目的を常に第一の目的とし、運営によって利益を得ることを第一の目的としてはならない。
+        </p>
+
+        <h3>10 不確かな情報</h3>
+
+        <p>
+          不確かな情報によって、利用者が問題の解答を誤ったり、本番の試験において十分な成果を得られなくなったりすることがあってはならない。
+        </p>
+
+        <p>
+          分かりやすい説明であっても、その内容に不確かな点がある場合は修正を行う。
+          また、正確性を損なうことなく、分かりやすく理解できる説明方法がないか、常に模索し続ける。
+        </p>
+
+        <h3>11 他サービスへの過度な宣伝・誘導</h3>
+
+        <p>
+          Master-Study内の各サイトにおいて、他のサイトやサービスへの自然な導線を設けることは認める。
+          ただし、利用者に対して他のサイトやサービスの利用を過度に促したり、強制したりしてはならない。
+        </p>
+
+        <p>
+          特に、Master-Study以外の方が運営するサイトやサービスにおいては、宣伝や誘導が過度なものとならないよう、自然な案内の範囲にとどめる。
+        </p>
+
+        <h2>5. 将来</h2>
+
+        <h3>12 発展</h3>
+
+        <p>
+          Master-Study内の利用者が増加し、運営の規模が発展していくことを歓迎する。
+          また、サイトの質の向上や、対応する学習分野・内容の拡充など、サービスそのものが発展していくことも歓迎する。
+        </p>
+
+        <p>
+          さらに、発展のために、利用者が自主的にMaster-Study内のサイトを友人などに紹介することも歓迎する。
+        </p>
+
+        <div class="article-footer">
+          <a href="blog.html" class="back-link">
+            ← 記事一覧へ戻る
+          </a>
+
+          <a href="index.html" class="back-link">
+            MASTER-STUDY TOP →
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo">MASTER-STUDY</div>
+        <p>Study Engineering Project</p>
+      </div>
+
+      <div>
+        © 2026-2027 Master-Study
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
